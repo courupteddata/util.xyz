@@ -284,7 +284,7 @@ jobs:
       MIN_AGE_HOURS: "24"
 
       # Set to "true" to only log what would be deleted
-      DRY_RUN: "true"
+      DRY_RUN: "false"
 
     steps:
       - name: Set Kubernetes context

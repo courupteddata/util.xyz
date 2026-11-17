@@ -77,11 +77,6 @@ fn Shell() -> Element {
         div { class: "shell",
             header {
                 Link { class: "brand", to: Route::Home {}, "util.xyz" }
-                nav {
-                    for service in services() {
-                        Link { key: "{service.name}", to: service.to.clone(), "{service.name}" }
-                    }
-                }
             }
             main { Outlet::<Route> {} }
         }
